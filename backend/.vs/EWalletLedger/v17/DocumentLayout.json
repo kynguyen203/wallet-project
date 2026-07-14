@@ -1,0 +1,177 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\source\\wallet-project\\backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9DFDCF63-92BB-49E7-A987-B69F4D81D906}|tests\\EWalletLedger.IntegrationTests\\EWalletLedger.IntegrationTests.csproj|c:\\source\\wallet-project\\backend\\tests\\ewalletledger.integrationtests\\ewalletledger.integrationtests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{9DFDCF63-92BB-49E7-A987-B69F4D81D906}|tests\\EWalletLedger.IntegrationTests\\EWalletLedger.IntegrationTests.csproj|solutionrelative:tests\\ewalletledger.integrationtests\\ewalletledger.integrationtests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8803524-C569-4C59-A5C2-5816AE7307A0}|tests\\EWalletLedger.Application.Tests\\EWalletLedger.Application.Tests.csproj|c:\\source\\wallet-project\\backend\\tests\\ewalletledger.application.tests\\ewalletledger.application.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D8803524-C569-4C59-A5C2-5816AE7307A0}|tests\\EWalletLedger.Application.Tests\\EWalletLedger.Application.Tests.csproj|solutionrelative:tests\\ewalletledger.application.tests\\ewalletledger.application.tests.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99817EBC-722A-4426-8737-153C83D01719}|src\\EWalletLedger.Infrastructure\\EWalletLedger.Infrastructure.csproj|c:\\source\\wallet-project\\backend\\src\\ewalletledger.infrastructure\\ewalletledger.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{99817EBC-722A-4426-8737-153C83D01719}|src\\EWalletLedger.Infrastructure\\EWalletLedger.Infrastructure.csproj|solutionrelative:src\\ewalletledger.infrastructure\\ewalletledger.infrastructure.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5280614F-09DC-4814-945B-F0636CB0535E}|src\\EWalletLedger.Domain\\EWalletLedger.Domain.csproj|c:\\source\\wallet-project\\backend\\src\\ewalletledger.domain\\ewalletledger.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{5280614F-09DC-4814-945B-F0636CB0535E}|src\\EWalletLedger.Domain\\EWalletLedger.Domain.csproj|solutionrelative:src\\ewalletledger.domain\\ewalletledger.domain.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CF7B7F64-D264-4D50-A3F2-7A774CF3AF47}|src\\EWalletLedger.Application\\EWalletLedger.Application.csproj|c:\\source\\wallet-project\\backend\\src\\ewalletledger.application\\ewalletledger.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{CF7B7F64-D264-4D50-A3F2-7A774CF3AF47}|src\\EWalletLedger.Application\\EWalletLedger.Application.csproj|solutionrelative:src\\ewalletledger.application\\ewalletledger.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0576FC0-62F1-4668-8BE5-6B3BC3438194}|src\\EWalletLedger.Api\\EWalletLedger.Api.csproj|c:\\source\\wallet-project\\backend\\src\\ewalletledger.api\\ewalletledger.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{E0576FC0-62F1-4668-8BE5-6B3BC3438194}|src\\EWalletLedger.Api\\EWalletLedger.Api.csproj|solutionrelative:src\\ewalletledger.api\\ewalletledger.api.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E0576FC0-62F1-4668-8BE5-6B3BC3438194}|src\\EWalletLedger.Api\\EWalletLedger.Api.csproj|c:\\source\\wallet-project\\backend\\src\\ewalletledger.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E0576FC0-62F1-4668-8BE5-6B3BC3438194}|src\\EWalletLedger.Api\\EWalletLedger.Api.csproj|solutionrelative:src\\ewalletledger.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99817EBC-722A-4426-8737-153C83D01719}|src\\EWalletLedger.Infrastructure\\EWalletLedger.Infrastructure.csproj|c:\\source\\wallet-project\\backend\\src\\ewalletledger.infrastructure\\services\\qrcode\\qrcodegenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99817EBC-722A-4426-8737-153C83D01719}|src\\EWalletLedger.Infrastructure\\EWalletLedger.Infrastructure.csproj|solutionrelative:src\\ewalletledger.infrastructure\\services\\qrcode\\qrcodegenerator.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{99817EBC-722A-4426-8737-153C83D01719}|src\\EWalletLedger.Infrastructure\\EWalletLedger.Infrastructure.csproj|c:\\source\\wallet-project\\backend\\src\\ewalletledger.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{99817EBC-722A-4426-8737-153C83D01719}|src\\EWalletLedger.Infrastructure\\EWalletLedger.Infrastructure.csproj|solutionrelative:src\\ewalletledger.infrastructure\\dependencyinjection.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{6324226f-61b6-4f28-92ee-18d4b5fe1e48}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "EWalletLedger.IntegrationTests",
+              "DocumentMoniker": "C:\\source\\wallet-project\\backend\\tests\\EWalletLedger.IntegrationTests\\EWalletLedger.IntegrationTests.csproj",
+              "RelativeDocumentMoniker": "tests\\EWalletLedger.IntegrationTests\\EWalletLedger.IntegrationTests.csproj",
+              "ToolTip": "C:\\source\\wallet-project\\backend\\tests\\EWalletLedger.IntegrationTests\\EWalletLedger.IntegrationTests.csproj",
+              "RelativeToolTip": "tests\\EWalletLedger.IntegrationTests\\EWalletLedger.IntegrationTests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-07-13T10:28:25.718Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "EWalletLedger.Application.Tests",
+              "DocumentMoniker": "C:\\source\\wallet-project\\backend\\tests\\EWalletLedger.Application.Tests\\EWalletLedger.Application.Tests.csproj",
+              "RelativeDocumentMoniker": "tests\\EWalletLedger.Application.Tests\\EWalletLedger.Application.Tests.csproj",
+              "ToolTip": "C:\\source\\wallet-project\\backend\\tests\\EWalletLedger.Application.Tests\\EWalletLedger.Application.Tests.csproj",
+              "RelativeToolTip": "tests\\EWalletLedger.Application.Tests\\EWalletLedger.Application.Tests.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-07-13T10:28:24.207Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "EWalletLedger.Infrastructure",
+              "DocumentMoniker": "C:\\source\\wallet-project\\backend\\src\\EWalletLedger.Infrastructure\\EWalletLedger.Infrastructure.csproj",
+              "RelativeDocumentMoniker": "src\\EWalletLedger.Infrastructure\\EWalletLedger.Infrastructure.csproj",
+              "ToolTip": "C:\\source\\wallet-project\\backend\\src\\EWalletLedger.Infrastructure\\EWalletLedger.Infrastructure.csproj",
+              "RelativeToolTip": "src\\EWalletLedger.Infrastructure\\EWalletLedger.Infrastructure.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-07-13T10:28:14.44Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EWalletLedger.Domain",
+              "DocumentMoniker": "C:\\source\\wallet-project\\backend\\src\\EWalletLedger.Domain\\EWalletLedger.Domain.csproj",
+              "RelativeDocumentMoniker": "src\\EWalletLedger.Domain\\EWalletLedger.Domain.csproj",
+              "ToolTip": "C:\\source\\wallet-project\\backend\\src\\EWalletLedger.Domain\\EWalletLedger.Domain.csproj",
+              "RelativeToolTip": "src\\EWalletLedger.Domain\\EWalletLedger.Domain.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-07-13T10:28:12.259Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EWalletLedger.Application",
+              "DocumentMoniker": "C:\\source\\wallet-project\\backend\\src\\EWalletLedger.Application\\EWalletLedger.Application.csproj",
+              "RelativeDocumentMoniker": "src\\EWalletLedger.Application\\EWalletLedger.Application.csproj",
+              "ToolTip": "C:\\source\\wallet-project\\backend\\src\\EWalletLedger.Application\\EWalletLedger.Application.csproj",
+              "RelativeToolTip": "src\\EWalletLedger.Application\\EWalletLedger.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-07-13T10:28:10.603Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "EWalletLedger.Api",
+              "DocumentMoniker": "C:\\source\\wallet-project\\backend\\src\\EWalletLedger.Api\\EWalletLedger.Api.csproj",
+              "RelativeDocumentMoniker": "src\\EWalletLedger.Api\\EWalletLedger.Api.csproj",
+              "ToolTip": "C:\\source\\wallet-project\\backend\\src\\EWalletLedger.Api\\EWalletLedger.Api.csproj",
+              "RelativeToolTip": "src\\EWalletLedger.Api\\EWalletLedger.Api.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-07-13T10:27:44.207Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\source\\wallet-project\\backend\\src\\EWalletLedger.Api\\Program.cs",
+              "RelativeDocumentMoniker": "src\\EWalletLedger.Api\\Program.cs",
+              "ToolTip": "C:\\source\\wallet-project\\backend\\src\\EWalletLedger.Api\\Program.cs",
+              "RelativeToolTip": "src\\EWalletLedger.Api\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T10:05:36.389Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "QrCodeGenerator.cs",
+              "DocumentMoniker": "C:\\source\\wallet-project\\backend\\src\\EWalletLedger.Infrastructure\\Services\\QrCode\\QrCodeGenerator.cs",
+              "RelativeDocumentMoniker": "src\\EWalletLedger.Infrastructure\\Services\\QrCode\\QrCodeGenerator.cs",
+              "ToolTip": "C:\\source\\wallet-project\\backend\\src\\EWalletLedger.Infrastructure\\Services\\QrCode\\QrCodeGenerator.cs",
+              "RelativeToolTip": "src\\EWalletLedger.Infrastructure\\Services\\QrCode\\QrCodeGenerator.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T10:03:18.592Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DependencyInjection.cs",
+              "DocumentMoniker": "C:\\source\\wallet-project\\backend\\src\\EWalletLedger.Infrastructure\\DependencyInjection.cs",
+              "RelativeDocumentMoniker": "src\\EWalletLedger.Infrastructure\\DependencyInjection.cs",
+              "ToolTip": "C:\\source\\wallet-project\\backend\\src\\EWalletLedger.Infrastructure\\DependencyInjection.cs",
+              "RelativeToolTip": "src\\EWalletLedger.Infrastructure\\DependencyInjection.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-13T10:03:16.32Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

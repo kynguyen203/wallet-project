@@ -1,0 +1,14 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\src",
+    "\\src\\EWalletLedger.Api\\Hubs",
+    "\\src\\EWalletLedger.Api\\Middleware",
+    "\\src\\EWalletLedger.Application\\Accounts",
+    "\\src\\EWalletLedger.Application\\Accounts\\Commands",
+    "\\src\\EWalletLedger.Application\\Accounts\\Commands\\CreateAccount",
+    "\\src\\EWalletLedger.Application\\Accounts\\Queries"
+  ],
+  "SelectedNode": "\\EWalletLedger.sln",
+  "PreviewInSolutionExplorer": false
+}

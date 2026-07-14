@@ -1,0 +1,18 @@
+name: mobile-ci
+on:
+  push:
+    paths:
+      - 'apps/mobile/**'
+      - 'packages/**'
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: pnpm/action-setup@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - run: pnpm install --filter=mobile...
+      - run: pnpm --filter=mobile lint
+      - run: pnpm --filter=mobile test
